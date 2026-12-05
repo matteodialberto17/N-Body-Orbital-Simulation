@@ -6,10 +6,6 @@ A numerical N-body simulation in Python (`NumPy`, `Matplotlib`) modelling couple
 
 ![Star, Planet, and Moon Orbital Animation](results/sun_planet_moon.gif)
 
-*3-year numerical integration of a hierarchical three-body system ($M_{\text{star}} = 1.5 \times 10^{30}\text{ kg}$, $M_{\text{planet}} = 1.5 \times 10^{28}\text{ kg}$, $M_{\text{moon}} = 8.2 \times 10^{22}\text{ kg}$, timestep $\Delta t = 10^{-3}\text{ yr}$), illustrating the epicyclic lunar orbit superimposed on the primary planetary trajectory.*
-
----
-
 ## Simulated Physical Systems & Investigations
 
 1. **Two-Body Central Force Benchmark & Parameter Sensitivity:**
