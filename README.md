@@ -7,5 +7,5 @@ A numerical N-body simulation in Python (`NumPy`, `Matplotlib`) modelling couple
 1. **Two-Body Central Force Benchmark & Parameter Sensitivity:**
 2. **Non-Interacting vs. Gravitationally Coupled Two-Planet Systems:**
 3. **Hierarchical 3-Body System (Star–Planet–Moon):**
-   ![Star, Planet, and Moon Orbital Animation](results/sun_planet_moon.gif)
+   ![Star, Planet, and Moon Orbital Animation](sun_planet_moon.gif)
 4. **Restricted Three-Body Binary Star Dynamics:**
