@@ -1,2 +1,2 @@
 # N-Body-Orbital-Simulation
-My fiirst year project simulating the gravitational interactions between different combinations of massive bodies.
+Numerical N-body simulation modelling gravitational dynamics and orbital stability across multi-body planetary and lunar systems
